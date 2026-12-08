@@ -3,14 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- Primäre SEO Meta-Tags (Yoast-Logik manuell) -->
+
   <title>LocationTV Deluxe | Reisefilme, Kreuzfahrtfilme &amp; Regionale Guides</title>
   <meta name="description" content="Authentische Reisefilme, Kreuzfahrt-Dokumentationen (Norwegen, Adria, Mittelmeer), Audio-Guides und persönlich getestete Ausflugstipps für Rhein-Main &amp; Pfalz von Sebastian &amp; Nadine.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="https://locationtvdeluxe.com/">
 
-  <!-- Open Graph / Social Media Vorschau -->
   <meta property="og:locale" content="de_DE">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LocationTV Deluxe | Reisefilme, Kreuzfahrtfilme &amp; Regionale Guides">
@@ -18,7 +16,6 @@
   <meta property="og:url" content="https://locationtvdeluxe.com/">
   <meta property="og:site_name" content="LocationTV Deluxe">
 
-  <!-- Strukturierte Daten (Schema.org JSON-LD für Google & KI-Suche) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -48,21 +45,44 @@
 
   <style>
     /* ==========================================================================
-       1. LOKALE SCHRIFTARTEN (DSGVO-KONFORM AUS EIGENEM GITHUB-REPO)
-       Bitte Dateinamen exakt an deinen /fonts/ Ordner auf GitHub anpassen!
+       1. LOKALE SCHRIFTARTEN AUS /fonts/ (OHNE GOOGLE-SERVER)
        ========================================================================== */
     @font-face {
-      font-family: 'BrandSans';
-      src: url('./fonts/montserrat-regular.woff2') format('woff2');
+      font-family: 'InterLocal';
+      src: url('/fonts/inter-latin-400-normal.woff2') format('woff2');
       font-weight: 400;
       font-style: normal;
       font-display: swap;
     }
 
     @font-face {
-      font-family: 'BrandSans';
-      src: url('./fonts/montserrat-700.woff2') format('woff2');
+      font-family: 'InterLocal';
+      src: url('/fonts/inter-latin-600-normal.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'InterLocal';
+      src: url('/fonts/inter-latin-700-normal.woff2') format('woff2');
       font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'MontserratLocal';
+      src: url('/fonts/montserrat-latin-700-normal.woff2') format('woff2');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'MontserratLocal';
+      src: url('/fonts/montserrat-latin-800-normal.woff2') format('woff2');
+      font-weight: 800;
       font-style: normal;
       font-display: swap;
     }
@@ -94,11 +114,15 @@
     }
 
     body {
-      font-family: 'BrandSans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: 'InterLocal', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background-color: var(--bg-dark);
       color: var(--text-main);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .brand {
+      font-family: 'MontserratLocal', 'InterLocal', sans-serif;
     }
 
     a {
@@ -114,7 +138,7 @@
     }
 
     /* ==========================================================================
-       3. HEADER & EINHEITLICHE NAVIGATION (KEIN DOPPELTES MENÜ MEHR)
+       3. HEADER & NAVIGATION
        ========================================================================== */
     header {
       position: sticky;
@@ -136,8 +160,8 @@
 
     .brand {
       font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: 1.5px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
       color: var(--text-main);
     }
@@ -155,6 +179,7 @@
 
     nav a {
       font-size: 0.95rem;
+      font-weight: 600;
       color: var(--text-muted);
       transition: color 0.2s ease;
     }
@@ -233,7 +258,7 @@
     }
 
     /* ==========================================================================
-       5. SEKTIONEN & KARTEN-GRID (INTERNE VERLINKUNG FÜR SEO)
+       5. SEKTIONEN & KARTEN-GRID
        ========================================================================== */
     section {
       padding: 68px 0;
@@ -311,7 +336,7 @@
     }
 
     /* ==========================================================================
-       6. VERTRAUENS-BLOCK (E-E-A-T: WER STEHT DAHINTER?)
+       6. VERTRAUENS-BLOCK
        ========================================================================== */
     .trust-box {
       background: var(--bg-card);
@@ -373,7 +398,6 @@
 </head>
 <body>
 
-  <!-- EINHEITLICHER HEADER -->
   <header>
     <div class="container nav-wrapper">
       <a href="index.html" class="brand">LocationTV <span>Deluxe</span></a>
@@ -390,14 +414,13 @@
   </header>
 
   <main>
-    <!-- HERO: KLARES NUTZENVERSPRECHEN IN 3 SEKUNDEN -->
     <section class="hero">
       <div class="container">
         <span class="eyebrow">Reisefilme · Audio-Guides · Regionale Entdeckungen</span>
         <h1>Echte Reise-Erlebnisse und persönliche Guides – ohne Hochglanz-Filter</h1>
         <p>
-          Wir sind Sebastian und Nadine. Statt austauschbarer Werbetexte produzieren wir ehrliche Reisefilme, 
-          Kreuzfahrt-Dokumentationen und praxisnahe Audio- &amp; Ausflugs-Guides für alle, die vorher genau wissen wollen, 
+          Wir sind Sebastian und Nadine. Statt austauschbarer Werbetexte produzieren wir ehrliche Reisefilme,
+          Kreuzfahrt-Dokumentationen und praxisnahe Audio- &amp; Ausflugs-Guides für alle, die vorher genau wissen wollen,
           was sich vor Ort wirklich lohnt.
         </p>
         <div class="cta-group">
@@ -407,7 +430,6 @@
       </div>
     </section>
 
-    <!-- HAUPTTHEMEN (THEMEN-HUBS FÜR STARKE INTERNE VERLINKUNG) -->
     <section id="themen">
       <div class="container">
         <div class="section-header">
@@ -416,39 +438,36 @@
         </div>
 
         <div class="grid">
-          <!-- Karte 1: Reisefilme & Kreuzfahrten -->
           <article class="card">
             <div>
               <div class="card-tag">Filme &amp; Dokus</div>
               <h3>Reisefilme &amp; Kreuzfahrt-Highlights</h3>
               <p>
-                Begleite uns durch die Fjorde Norwegens, entlang der Adria, durchs östliche Mittelmeer oder nach Mykonos 
+                Begleite uns durch die Fjorde Norwegens, entlang der Adria, durchs östliche Mittelmeer oder nach Mykonos
                 und Bodrum. Authentisch gefilmt, ruhig erzählt und mit echten Eindrücken von Bord und Land.
               </p>
             </div>
             <a href="filmverleih.html" class="card-link">Zu den Reisefilmen &amp; Vorführungen →</a>
           </article>
 
-          <!-- Karte 2: Weihnachtsmärkte -->
           <article class="card">
             <div>
               <div class="card-tag">Saison-Guide</div>
               <h3>Weihnachtsmärkte in Rhein-Main &amp; Pfalz</h3>
               <p>
-                Persönlich besucht statt nur abgeschrieben: Unsere ehrlichen Eindrücke, kulinarischen Highlights und 
+                Persönlich besucht statt nur abgeschrieben: Unsere ehrlichen Eindrücke, kulinarischen Highlights und
                 Audio-Begleiter zu den schönsten Märkten von Rüdesheim und Frankfurt bis Mannheim, Worms und Bad Wimpfen.
               </p>
             </div>
             <a href="weihnachtsmarkt.html" class="card-link">Zum Weihnachtsmarkt-Guide →</a>
           </article>
 
-          <!-- Karte 3: Filmverleih & Events -->
           <article class="card">
             <div>
               <div class="card-tag">Für Vereine &amp; Kinos</div>
               <h3>Filmverleih, Live-Vorträge &amp; 360°-Shows</h3>
               <p>
-                Du planst einen Themenabend im Verein, ein Sonderprogramm im Kino oder ein Event? Buche unsere 
+                Du planst einen Themenabend im Verein, ein Sonderprogramm im Kino oder ein Event? Buche unsere
                 Reisedokumentationen und Multimedia-Vorträge inklusive persönlicher Moderation.
               </p>
             </div>
@@ -458,7 +477,6 @@
       </div>
     </section>
 
-    <!-- REGIONALE HIGHLIGHTS & EVENTS -->
     <section id="regional">
       <div class="container">
         <div class="section-header">
@@ -472,7 +490,7 @@
               <div class="card-tag">Event-Dokumentation</div>
               <h3>Backfischfest Worms – Der große Festumzug</h3>
               <p>
-                Unser 18-minütiger Eventfilm fängt die Stimmung des traditionellen Wormser Festumzugs ein – inklusive 
+                Unser 18-minütiger Eventfilm fängt die Stimmung des traditionellen Wormser Festumzugs ein – inklusive
                 Vereinspräsentationen und besonderer 360°-Perspektiven mitten aus dem Geschehen.
               </p>
             </div>
@@ -484,7 +502,7 @@
               <div class="card-tag">Genuss-Guide</div>
               <h3>Gansessen-Saison in Rhein-Main &amp; Pfalz</h3>
               <p>
-                Ab November unterwegs auf den Spuren der klassischen Martinsgans: Wo stimmt die Qualität, wie ist die 
+                Ab November unterwegs auf den Spuren der klassischen Martinsgans: Wo stimmt die Qualität, wie ist die
                 Atmosphäre und welche Adressen lohnen sich für einen genussvollen Abend?
               </p>
             </div>
@@ -496,7 +514,7 @@
               <div class="card-tag">Städtetrips</div>
               <h3>Heidelberg &amp; Speyer aus neuer Perspektive</h3>
               <p>
-                Historische Altstädte, Dom, Schloss und Luftaufnahmen aus der Region – kompakte Filmporträts und 
+                Historische Altstädte, Dom, Schloss und Luftaufnahmen aus der Region – kompakte Filmporträts und
                 Inspiration für deinen nächsten Wochenendausflug.
               </p>
             </div>
@@ -506,7 +524,6 @@
       </div>
     </section>
 
-    <!-- WARUM LOCATIONTV DELUXE? (VERTRAUENSANKER / E-E-A-T) -->
     <section id="ueber-uns">
       <div class="container">
         <div class="trust-box">
@@ -514,7 +531,7 @@
             <span class="eyebrow">Wer hinter LocationTV Deluxe steckt</span>
             <h2>Persönlich vor Ort statt vom Schreibtisch aus</h2>
             <p style="color: var(--text-muted); margin-top: 12px;">
-              Jeder Film, jeder Audio-Guide und jede Empfehlung entsteht auf unseren eigenen Reisen und Ausflügen. 
+              Jeder Film, jeder Audio-Guide und jede Empfehlung entsteht auf unseren eigenen Reisen und Ausflügen.
               Wir zeigen nicht nur die Postkartenmotive, sondern sagen ehrlich, was dich vor Ort erwartet.
             </p>
           </div>
@@ -528,7 +545,6 @@
       </div>
     </section>
 
-    <!-- KONTAKT -->
     <section id="kontakt" style="border-bottom: none;">
       <div class="container">
         <div class="section-header">
@@ -540,7 +556,6 @@
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer>
     <div class="container footer-inner">
       <div>© 2026 LocationTV Deluxe – Sebastian Eschenfelder &amp; Nadine Breitwieser</div>
