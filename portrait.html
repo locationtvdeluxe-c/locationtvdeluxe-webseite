@@ -15,7 +15,6 @@
   <meta property="og:description" content="Klarer Hintergrund, klare Anweisung, Foto &amp; Video für Social Media – Paket A Classic, Paket B Auffällig, Paket C Ausdruckstark mit Maske.">
   <meta property="og:url" content="https://locationtvdeluxe.com/portrait.html">
   <meta property="og:site_name" content="LocationTV Deluxe">
-  <meta property="og:image" content="https://locationtvdeluxe.com/assets/portrait-color.JPG">
 
   <script type="application/ld+json">
   {
@@ -66,4 +65,413 @@
     }
 
     @font-face {
-      
+      font-family: 'MontserratLocal';
+      src: url('/fonts/montserrat-latin-800-normal.woff2') format('woff2');
+      font-weight: 800;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg-dark: #0f141c;
+      --bg-card: #18202c;
+      --bg-card-hover: #202b3b;
+      --accent-gold: #d4af37;
+      --accent-gold-hover: #e6c34e;
+      --text-main: #f3f5f8;
+      --text-muted: #aeb8c7;
+      --border-subtle: rgba(255, 255, 255, 0.09);
+      --max-width: 1140px;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'InterLocal', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .brand {
+      font-family: 'MontserratLocal', 'InterLocal', sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 20, 28, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 72px;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--text-main);
+    }
+
+    .brand span {
+      color: var(--accent-gold);
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--accent-gold);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (max-width: 820px) {
+      .menu-toggle {
+        display: inline-block;
+      }
+
+      nav {
+        display: none;
+        width: 100%;
+        padding-bottom: 16px;
+      }
+
+      nav.open {
+        display: block;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 12px;
+        border-top: 1px solid var(--border-subtle);
+        padding-top: 14px;
+      }
+    }
+
+    .hero {
+      padding: 76px 0 60px;
+      background: radial-gradient(circle at top right, #1e293b 0%, var(--bg-dark) 68%);
+      border-bottom: 1px solid var(--border-subtle);
+      text-align: center;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      color: var(--accent-gold);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4.2vw, 3rem);
+      line-height: 1.18;
+      text-transform: uppercase;
+      margin: 0 auto 16px;
+      max-width: 820px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 60px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 32px;
+      max-width: 820px;
+      margin: 0 auto 24px;
+    }
+
+    .card:last-child {
+      margin-bottom: 0;
+    }
+
+    .card h2,
+    .card h3 {
+      color: var(--accent-gold);
+      margin-bottom: 14px;
+    }
+
+    .card h2 {
+      font-size: clamp(1.4rem, 2.8vw, 1.85rem);
+      text-align: center;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .bg-badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .bg-pill {
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .bg-white { background: #f8fafc; color: #0f141c; }
+    .bg-gray  { background: #64748b; color: #ffffff; }
+    .bg-black { background: #090c10; color: #f8fafc; border-color: rgba(255,255,255,0.22); }
+
+    .package-item {
+      border-left: 3px solid var(--accent-gold);
+      padding-left: 20px;
+      margin-bottom: 26px;
+    }
+
+    .package-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .package-claim {
+      color: var(--accent-gold);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .signup-box {
+      text-align: center;
+    }
+
+    .btn-gold {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 15px 32px;
+      border-radius: 999px;
+      background: var(--accent-gold);
+      color: #0f141c;
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      transition: all 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      background: var(--accent-gold-hover);
+      transform: translateY(-1px);
+    }
+
+    footer {
+      padding: 44px 0;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    .footer-team {
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .footer-links {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: var(--accent-gold);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">LocationTV <span>Deluxe</span></a>
+      <button class="menu-toggle" aria-label="Menü öffnen" onclick="document.getElementById('main-nav').classList.toggle('open')">
+        ☰ Menü
+      </button>
+      <nav id="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="portrait.html" class="active">Portrait</a></li>
+          <li><a href="filmverleih.html">Reisefilme &amp; Vorträge</a></li>
+          <li><a href="deluxetalk.html">Deluxe Talk</a></li>
+          <li><a href="weihnachtsmarkt.html">Weihnachtsmärkte</a></li>
+          <li><a href="ratgeber.html">Ratgeber</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="pill">Portrait Content</span>
+        <h1>Deine Persönlichkeit in Szene</h1>
+        <p>Drei Wege, dich und deinen Charakter zu zeigen.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="card">
+          <h2>Klarer Hintergrund. Klare Anweisung.</h2>
+          <p style="text-align: center;">Weißer Hintergrund. Grauer Hintergrund. Schwarzer Hintergrund.</p>
+          <div class="bg-badges">
+            <span class="bg-pill bg-white">Weiß</span>
+            <span class="bg-pill bg-gray">Grau</span>
+            <span class="bg-pill bg-black">Schwarz</span>
+          </div>
+          <p style="text-align: center;">
+            Wir setzen dich in Szene, richten deine Kleidung und geben dir die perfekte Anweisung, dich und deinen Charakter zu zeigen.
+          </p>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <h2>Content für alle</h2>
+          <p>Content für Social Media. Content für uns. Content für Dich.</p>
+          <p style="color: var(--accent-gold); font-weight: 700;">Foto und Video.</p>
+        </div>
+
+        <div class="card">
+          <h2>Für wen ist das?</h2>
+          <p>
+            Unser LocationTV Deluxe Portrait ist für Menschen, die sich gerne ausprobieren möchten, sich zeigen und präsentieren wollen.
+          </p>
+          <p>
+            Auch für Geschäftskunden. Selbstständige, Restaurant, Weingut, Optiker mit Brillen, Models, Freiberufler.
+          </p>
+          <p>Kreative und Normalos.</p>
+          <p><strong>Sei einfach Du und schlüpfe in deine Rolle.</strong></p>
+        </div>
+
+        <div class="card">
+          <h2>Die Pakete</h2>
+
+          <div class="package-item">
+            <h3>Paket A – Classic</h3>
+            <p class="package-claim">Schlicht. Akzent. Schick.</p>
+            <p>Du im Portrait. Du als Musiker/in. Du als Künstler/in.</p>
+          </div>
+
+          <div class="package-item">
+            <h3>Paket B – Auffällig</h3>
+            <p class="package-claim">Kreativ. Präsent.</p>
+            <p>Schlüpfe in deine Lieblingsrolle. Zeig dich.</p>
+          </div>
+
+          <div class="package-item">
+            <h3>Paket C – Ausdruckstark, mit Maske</h3>
+            <p class="package-claim">Kunst. Provokant. Einzigartig. Mutig.</p>
+            <p>Mit Maske. Ausdrucksstark. Für alle, die etwas wagen wollen.</p>
+          </div>
+        </div>
+
+        <div class="card signup-box">
+          <h2>Anmeldung</h2>
+          <p>Unter <strong>kontakt@locationtvdeluxe.com</strong> nehmen wir Anmeldungen entgegen.</p>
+          <p><strong>Betreff: Portrait</strong></p>
+          <p>Gib deinen Vornamen und Nachnamen an.</p>
+          <a href="mailto:kontakt@locationtvdeluxe.com?subject=Portrait%20%E2%80%93%20Vor-%20und%20Nachname" class="btn-gold">Jetzt anmelden</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-team">Euer Content Team</div>
+      <div>Authentisch. Ehrlich. Mit Mehrwert.</div>
+      <div style="margin-top: 8px;">© 2026 LocationTV Deluxe. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
