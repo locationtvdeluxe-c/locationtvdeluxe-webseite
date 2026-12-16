@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Links | Weihnachtsfilme & Reisefilme | LocationTV Deluxe</title>
-  <meta name="description" content="Übersicht aller Links zu unseren Weihnachtsfilmen und Reisefilmen. Direkt zu den einzelnen Märkten, Kreuzfahrten und Reportagen von LocationTV Deluxe.">
+  <title>Links | Top Weihnachtsfilme & Reisefilme | LocationTV Deluxe</title>
+  <meta name="description" content="Direkte Produktlinks zu unseren Top Weihnachtsfilmen, Guides und Reisefilmen auf Copecart. Maximal 15 schnelle Einstiege.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://locationtvdeluxe.com/links.html">
 
   <meta property="og:locale" content="de_DE">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Links zu Weihnachtsfilmen & Reisefilmen | LocationTV Deluxe">
-  <meta property="og:description" content="Baumstruktur mit direkten Links zu allen Weihnachtsmarkt-Filmen und unseren Reisefilmen.">
+  <meta property="og:title" content="Links zu Top Weihnachtsfilmen & Reisefilmen | LocationTV Deluxe">
+  <meta property="og:description" content="Direkte Links zu den Produktseiten auf Copecart – Weihnachtsfilme zuerst, dann Reisefilme.">
   <meta property="og:url" content="https://locationtvdeluxe.com/links.html">
   <meta property="og:site_name" content="LocationTV Deluxe">
 
@@ -54,7 +54,7 @@
       --text-main: #f3f5f8;
       --text-muted: #aeb8c7;
       --border-subtle: rgba(255, 255, 255, 0.09);
-      --max-width: 900px;
+      --max-width: 820px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -122,74 +122,52 @@
     nav a:hover, nav a.active { color: var(--accent-gold); text-decoration: none; }
 
     .hero {
-      padding: 60px 0 40px;
+      padding: 60px 0 36px;
       border-bottom: 1px solid var(--border-subtle);
     }
 
     .hero h1 {
-      font-size: clamp(1.8rem, 4vw, 2.6rem);
-      margin-bottom: 12px;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin-bottom: 10px;
     }
 
-    .hero p { color: var(--text-muted); max-width: 680px; }
+    .hero p { color: var(--text-muted); }
 
-    section { padding: 48px 0; }
+    section { padding: 40px 0; }
 
     h2 {
-      font-size: 1.6rem;
-      margin-bottom: 20px;
+      font-size: 1.55rem;
+      margin-bottom: 18px;
       color: var(--accent-gold);
     }
 
-    /* Tree structure */
-    .link-tree {
+    .link-list {
       list-style: none;
-      padding-left: 0;
     }
 
-    .link-tree ul {
-      list-style: none;
-      padding-left: 28px;
-      margin-top: 6px;
-      border-left: 1px solid rgba(212, 175, 55, 0.25);
-    }
-
-    .link-tree li {
-      margin: 10px 0;
-      position: relative;
-    }
-
-    .link-tree li::before {
-      content: "";
-      position: absolute;
-      left: -28px;
-      top: 12px;
-      width: 18px;
-      height: 1px;
-      background: rgba(212, 175, 55, 0.35);
-    }
-
-    .link-tree > li::before { display: none; }
-
-    .link-tree a {
-      font-weight: 600;
-      font-size: 1.05rem;
-    }
-
-    .link-tree .sub a {
-      font-weight: 500;
-      font-size: 0.98rem;
-      color: var(--text-main);
-    }
-
-    .link-tree .sub a:hover { color: var(--accent-gold); }
-
-    .category {
+    .link-list li {
+      margin: 12px 0;
+      padding: 14px 18px;
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 28px;
-      margin-bottom: 32px;
+      border-radius: 10px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .link-list li:hover {
+      border-color: rgba(212, 175, 55, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .link-list a {
+      font-weight: 600;
+      font-size: 1.05rem;
+      display: block;
+    }
+
+    .link-list a::after {
+      content: " →";
+      font-weight: 400;
     }
 
     footer {
@@ -220,7 +198,7 @@
       <nav aria-label="Hauptnavigation">
         <ul>
           <li><a href="index.html">Start</a></li>
-          <li><a href="filmverleih.html">Reisefilme &amp; Vorträge</a></li>
+          <li><a href="filmverleih.html">Reisefilme</a></li>
           <li><a href="deluxetalk.html">Deluxe Talk</a></li>
           <li><a href="weihnachtsmarkt.html">Weihnachtsmärkte</a></li>
           <li><a href="links.html" class="active">Links</a></li>
@@ -233,8 +211,8 @@
   <main>
     <section class="hero">
       <div class="container">
-        <h1>Links zu unseren Filmen</h1>
-        <p>Direkter Zugriff auf alle Weihnachtsfilme und Reisefilme – strukturiert als Baum für schnellen Überblick.</p>
+        <h1>Top Links zu unseren Filmen</h1>
+        <p>Direkte Produktseiten auf Copecart – Weihnachtsfilme zuerst, darunter die Reisefilme. Maximal die wichtigsten 15.</p>
       </div>
     </section>
 
@@ -242,55 +220,20 @@
       <div class="container">
 
         <!-- Weihnachtsfilme -->
-        <div class="category">
-          <h2>Weihnachtsfilme &amp; Märkte</h2>
-          <ul class="link-tree">
-            <li>
-              <a href="weihnachtsmarkt.html">Weihnachtsmarkt-Guide 2026 (Übersicht)</a>
-              <ul class="sub">
-                <li><a href="ruedesheim.html">Rüdesheim – Weihnachtsmarkt der Nationen</a></li>
-                <li><a href="frankfurter-weihnachtsmarkt.html">Frankfurter Weihnachtsmarkt</a></li>
-                <li><a href="baden-baden.html">Christkindlmarkt Baden-Baden</a></li>
-                <li><a href="weihnachtsmarkt-lorsch.html">Blaues Weihnachtswunder Lorsch</a></li>
-                <li><a href="speyer.html">Weihnachtsmarkt Speyer</a></li>
-                <li><a href="heidelberg.html">Heidelberger Weihnachtsmarkt</a></li>
-                <li><a href="Weihnachtsmarkt-Audio-Guide.html">Weihnachtsmarkt Audio-Guide</a></li>
-                <li><a href="christmas-markets.html">Christmas Markets (English)</a></li>
-                <li><a href="gansessen.html">Gansessen &amp; Martinsgans</a></li>
-              </ul>
-            </li>
-          </ul>
-        </div>
+        <h2>Weihnachtsfilme &amp; Guides</h2>
+        <ul class="link-list">
+          <li><a href="https://copecart.com/products/3074e831/checkout" target="_blank" rel="noopener">Weihnachtsmarkt-Guide 2026 (PDF)</a></li>
+          <li><a href="https://copecart.com/products/df65d814/checkout" target="_blank" rel="noopener">Deluxe Talk: Weihnachtsmärkte 2026 (Audio)</a></li>
+        </ul>
 
         <!-- Reise Filme -->
-        <div class="category">
-          <h2>Reise Filme</h2>
-          <ul class="link-tree">
-            <li>
-              <a href="filmverleih.html">Alle Reisefilme &amp; Vorträge</a>
-              <ul class="sub">
-                <li><a href="norwegen-kreuzfahrt.html">Norwegen Kreuzfahrt – Fjorde &amp; Kopenhagen</a></li>
-                <li><a href="norwegen.html">Norwegen Erfahrungsbericht (AIDAnova)</a></li>
-                <li><a href="mykonos.html">Mykonos</a></li>
-                <li><a href="bodrum.html">Bodrum</a></li>
-                <li><a href="kreuzfahrt-mittelamerika.html">Karibik / Mittelamerika – Haie, Delfine &amp; Rochen</a></li>
-                <li><a href="kreuzfahrt-abc-inseln.html">ABC-Inseln Kreuzfahrt</a></li>
-                <li><a href="reisefilm-msc-kreuzfahrt.html">MSC Kreuzfahrt Reisefilm</a></li>
-                <li><a href="abc-islands-cruise.html">ABC Islands Cruise (English)</a></li>
-                <li><a href="central-america-cruise.html">Central America Cruise (English)</a></li>
-              </ul>
-            </li>
-            <li style="margin-top: 18px;">
-              <a href="heidelberg.html">Regionale Reisefilme</a>
-              <ul class="sub">
-                <li><a href="heidelberg.html">Heidelberg</a></li>
-                <li><a href="speyer.html">Speyer</a></li>
-                <li><a href="backfischfest.html">Backfischfest Worms</a></li>
-                <li><a href="ibiza-markt-mannheim.html">Ibiza Markt Mannheim</a></li>
-              </ul>
-            </li>
-          </ul>
-        </div>
+        <h2 style="margin-top: 40px;">Reise Filme</h2>
+        <ul class="link-list">
+          <li><a href="https://copecart.com/products/ee62c9d4/checkout" target="_blank" rel="noopener">Norwegen Kreuzfahrt – Fjorde &amp; Kopenhagen</a></li>
+          <li><a href="https://copecart.com/products/6671a538/checkout" target="_blank" rel="noopener">Mykonos Reisefilm</a></li>
+          <li><a href="https://copecart.com/products/b544b0d7/checkout" target="_blank" rel="noopener">MSC Kreuzfahrt Mittelmeer (50 Min)</a></li>
+          <li><a href="https://copecart.com/products/8dcc5fee/checkout" target="_blank" rel="noopener">ABC-Inseln / Karibik Guide &amp; Film</a></li>
+        </ul>
 
       </div>
     </section>
